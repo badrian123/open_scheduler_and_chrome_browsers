@@ -48,8 +48,8 @@ It is important to note that the value for key `"profile" ` must be unique for e
         "https://www.example.com",
         "https://www.example.com"
       ],
-      "x": 3840, #X-Cordinate position for where chrome window will be placed on screen.
-      "y": 200, #Y-Cordinate position for where chrome window will be placed on screen.
+      "x": 0, #X-Cordinate position for where chrome window will be placed on screen.
+      "y": 0, #Y-Cordinate position for where chrome window will be placed on screen.
       "w": 1096, #Desired width for chrome window browser to be in.
       "h": 630 #Desired height for chrome window browser to be in.
     }
